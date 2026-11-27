@@ -389,4 +389,4 @@ Codex → 内置浏览器中的已登录页面 → 筛选列表、打开工单�
 - [Apple：如果系统请求访问 Mac 上的钥匙串](https://support.apple.com/zh-cn/guide/keychain-access/kyca1243/mac)
 - [uv 安装指南](https://docs.astral.sh/uv/getting-started/installation/)
 - [相关笔记：飞书 CLI 与 MCP 接入实战](</AI/飞书 CLI 与 MCP 接入实战.md>)
-- [相关笔记：AI Coding 自测（二）：内置浏览器与 Playwright 对比](</AI/AI Coding 自测（二）：内置浏览器与 Playwright 对比.md>)
+- [相关笔记：AI Coding 自测（二）：内置浏览器](</AI/AI Coding 自测（二）：内置浏览器.md>)
