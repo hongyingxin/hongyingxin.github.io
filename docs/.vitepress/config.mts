@@ -22,7 +22,9 @@ const blogThemeConfig = getThemeConfig({
         'https://img.cdn.sugarat.top/mdImg/MTY3NDk5NTE2NzAzMA==674995167030',
       url: 'https://theme.sugarat.top/'
     },
-  ]
+  ],
+  // 开启 Mermaid渲染
+   mermaid: true
 })
 
 export default defineConfig({
