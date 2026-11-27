@@ -30,7 +30,7 @@
 
 - [Codex 自动生成周报](</AI/Codex 自动生成周报.md>)
 - [我的 H5 活动 AI 开发工作流](/AI/工作流.md)
-- [Codex：Switchyard 与 CC Switch 配置](</AI/Codex：Switchyard 与 CC Switch 配置.md>)
+- [Switchyard 与 CC Switch 配置](</AI/Switchyard 与 CC Switch 配置.md>)
 - [Clash Verge 分流与内网 DNS 配置](</AI/Clash Verge 分流与内网 DNS 配置.md>)
 - [AI Coding 自测（一）：框架选型](</AI/AI Coding 自测（一）：框架选型.md>)
 - [AI Coding 自测（二）：内置浏览器与 Playwright 对比](</AI/AI Coding 自测（二）：内置浏览器与 Playwright 对比.md>)

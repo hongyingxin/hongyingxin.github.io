@@ -1,4 +1,4 @@
-# Codex：Switchyard 与 CC Switch 配置
+# Switchyard 与 CC Switch 配置
 
 > AI 生成说明：本文由 AI 辅助整理与撰写。
 
