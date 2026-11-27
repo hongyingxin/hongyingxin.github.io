@@ -30,6 +30,7 @@ const blogThemeConfig = getThemeConfig({
 export default defineConfig({
   // 继承博客主题配置
   extends: blogThemeConfig,
+  lang: 'zh-CN',
   base: '/',
   title: "三寸光阴一个鑫",
   description: "个人技术博客",
@@ -49,6 +50,22 @@ export default defineConfig({
   
   // 主题配置
   themeConfig: {
+    outline: {
+      level: [2, 3],
+      label: '文章目录',
+    },
+    lastUpdated: {
+      text: '最后更新',
+    },
+    docFooter: {
+      prev: '上一篇',
+      next: '下一篇',
+    },
+    sidebarMenuLabel: '菜单',
+    returnToTopLabel: '返回顶部',
+    darkModeSwitchLabel: '切换主题',
+    lightModeSwitchTitle: '切换到浅色模式',
+    darkModeSwitchTitle: '切换到深色模式',
     // 导航栏
     nav: [
       { text: '个人作品展示', link: '/project.md' },
