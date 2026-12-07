@@ -1,4 +1,4 @@
-# AI Coding 自测（三）：接入 Playwright
+# AI Coding 自测（三）：H5活动实战
 
 前两篇[框架选型](</AI/AI Coding 自测（一）：框架选型.md>)与[内置浏览器和 Playwright 对比](</AI/AI Coding 自测（二）：内置浏览器.md>)介绍了不同工具的用途。这一篇结合一个实际的 Vue H5 活动项目，说明如何让 AI 编写并执行浏览器自测。
 
