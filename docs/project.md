@@ -44,12 +44,17 @@ lanhu-node，基于 MCP（Model Context Protocol）将蓝湖设计协作平台�
 
 ---
 
-## [AI助手](https://my-ai-tool.hongyingxin.com/) <Badge text="积极维护" type="tip" />
+## [AI助手](https://my-ai-tool.hongyingxin.com/) <Badge text="停止维护" type="info" />
 集成了多种 AI 能力的助手工具，支持对话、代码生成等功能。
 
 部署在自己的服务器上，搭建了自己的 Jenkins 服务器，支持自动部署和自定义构建。
 
+> 当前使用的 `hongyingxin.com` 域名即将到期，海外域名正在搭建中，完成后会更新预览地址。若原地址无法访问，可查看源码。
+
 - **预览地址**：[https://my-ai-tool.hongyingxin.com/](https://my-ai-tool.hongyingxin.com/)
+- **代码地址**：[https://github.com/hongyingxin/ai-tool-monorepo](https://github.com/hongyingxin/ai-tool-monorepo)
+
+项目已停止维护，AI 功能需自行配置有效的 Gemini API Key。
 
 ![AI助手](/assets/project/my-ai-tool.hongyingxin.com_.png)
 
@@ -71,7 +76,10 @@ lanhu-node，基于 MCP（Model Context Protocol）将蓝湖设计协作平台�
 
 部署在自己的服务器上，目前是手动打包部署。
 
+> 当前使用的 `hongyingxin.com` 域名即将到期，海外域名正在搭建中，完成后会更新预览地址。若原地址无法访问，可查看源码。
+
 - **预览地址**：[https://translator.hongyingxin.com/](https://translator.hongyingxin.com/)
+- **代码地址**：[https://github.com/hongyingxin/excel-translator](https://github.com/hongyingxin/excel-translator)
 
 ![翻译工具](/assets/project/translator.hongyingxin.com_.png)
 
