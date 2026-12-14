@@ -28,6 +28,7 @@
 
 ### 实践与工具
 
+- [Codex 如何操作浏览器](</AI/Codex 如何操作浏览器.md>)
 - [Codex 自动生成周报](</AI/Codex 自动生成周报.md>)
 - [我的 H5 活动 AI 开发工作流](/AI/工作流.md)
 - [公司 API 与 CC Switch 配置](</AI/公司 API 与 CC Switch 配置.md>)
