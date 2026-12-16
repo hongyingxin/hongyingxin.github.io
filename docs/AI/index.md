@@ -25,6 +25,7 @@
 - [飞书MCP](/AI/飞书MCP.md)
 - [飞书 CLI 与 MCP 接入实战](</AI/飞书 CLI 与 MCP 接入实战.md>)
 - [Codex 接入自建 Jira](</AI/Codex 接入自建 Jira.md>)
+- [跨工具同步 Skills 和 MCP](</AI/跨工具同步 Skills 和 MCP.md>)
 
 ### 实践与工具
 
