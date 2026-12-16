@@ -1,5 +1,5 @@
 ---
-sticky: 1
+sticky: 2
 ---
 
 # 基于 Vue3 的 Excel 文件处理与多语言导出实现
